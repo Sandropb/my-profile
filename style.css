@@ -1,0 +1,404 @@
+/* ============================================
+   SANDRO PHILIPPE-BLAZQUEZ — PROFIL
+   Theme: Clean Ocean Light
+   ============================================ */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #eef2f7;
+  color: #374151;
+  font-family: "Work Sans", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.7;
+}
+
+/* === CONTAINER === */
+.container {
+  width: 720px;
+  margin: 50px auto;
+}
+
+/* === CARD-WHITE === */
+.card-white {
+  background: white;
+  border-radius: 5px;
+  padding: 40px 45px;
+  margin-bottom: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  position: relative;
+  overflow: hidden;
+}
+
+.card-white::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 4px;
+  height: 100%;
+  background: linear-gradient(180deg, #0d7377, #14919b, transparent);
+}
+
+/* === HERO CARD === */
+.card-hero {
+  text-align: center;
+  padding-top: 50px;
+  padding-bottom: 45px;
+}
+
+.card-hero::before {
+  display: none;
+}
+
+.hero-accent {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, #0d7377, #14919b, #e2b714, #14919b, #0d7377);
+}
+
+/* === PROFILE IMAGE === */
+.img-circle {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  border: 3px solid #0d7377;
+  box-shadow: 0 0 0 6px rgba(13, 115, 119, 0.1), 0 8px 24px rgba(0, 0, 0, 0.1);
+  object-fit: cover;
+  margin-bottom: 24px;
+}
+
+/* === TYPOGRAPHY === */
+h1 {
+  font-family: "Cormorant Garamond", serif;
+  font-weight: 700;
+  font-size: 36px;
+  color: #111827;
+  letter-spacing: 0.5px;
+  line-height: 1.2;
+  margin-bottom: 6px;
+}
+
+h2 {
+  font-family: "Cormorant Garamond", serif;
+  font-weight: 600;
+  font-size: 24px;
+  color: #0d7377;
+  margin-bottom: 28px;
+  line-height: 1.3;
+}
+
+h3 {
+  font-family: "Work Sans", sans-serif;
+  font-weight: 500;
+  font-size: 17px;
+  color: #1f2937;
+  margin-bottom: 4px;
+  line-height: 1.4;
+}
+
+a {
+  color: #0d7377;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: #095c5f;
+}
+
+.subtitle {
+  font-size: 14px;
+  font-weight: 400;
+  color: #14919b;
+  text-transform: uppercase;
+  letter-spacing: 2.5px;
+  margin-bottom: 20px;
+}
+
+.intro-text {
+  max-width: 480px;
+  margin: 0 auto 28px auto;
+  font-size: 15px;
+  color: #6b7280;
+  line-height: 1.8;
+}
+
+.icon-heading {
+  color: #e2b714;
+  margin-right: 10px;
+  font-size: 20px;
+}
+
+/* === BUTTON === */
+.btn-accent {
+  display: inline-block;
+  background: linear-gradient(135deg, #0d7377, #14919b);
+  color: white;
+  font-family: "Work Sans", sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+  padding: 12px 30px;
+  border-radius: 50px;
+  text-decoration: none;
+  transition: all 0.35s ease;
+  box-shadow: 0 4px 15px rgba(13, 115, 119, 0.25);
+}
+
+.btn-accent:hover {
+  background: linear-gradient(135deg, #14919b, #1ab5c0);
+  box-shadow: 0 6px 25px rgba(20, 145, 155, 0.35);
+  transform: translateY(-2px);
+  color: white;
+}
+
+.btn-accent i {
+  margin-right: 8px;
+}
+
+/* === TIMELINE === */
+.timeline-item {
+  padding-left: 22px;
+  border-left: 2px solid rgba(13, 115, 119, 0.2);
+  margin-bottom: 26px;
+  position: relative;
+}
+
+.timeline-item:last-child {
+  margin-bottom: 0;
+}
+
+.timeline-item::before {
+  content: "";
+  position: absolute;
+  left: -5px;
+  top: 6px;
+  width: 8px;
+  height: 8px;
+  background: #14919b;
+  border-radius: 50%;
+  box-shadow: 0 0 6px rgba(20, 145, 155, 0.4);
+}
+
+.timeline-date {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 500;
+  color: #e2b714;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  margin-bottom: 6px;
+}
+
+.timeline-item p {
+  font-size: 14px;
+  color: #6b7280;
+}
+
+/* === PASSIONS GRID === */
+.passions-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.passion-item {
+  background: #f0fafb;
+  border: 1px solid rgba(13, 115, 119, 0.1);
+  border-radius: 8px;
+  padding: 22px 16px;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.passion-item:hover {
+  background: #e0f5f6;
+  border-color: rgba(20, 145, 155, 0.25);
+  transform: translateY(-3px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.06);
+}
+
+.passion-icon {
+  display: block;
+  font-size: 24px;
+  color: #14919b;
+  margin-bottom: 10px;
+}
+
+.passion-item span {
+  font-size: 13px;
+  color: #374151;
+}
+
+/* === SKILLS & LANGUAGES === */
+.skills-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+}
+
+.skills-col h3 {
+  color: #14919b;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  margin-bottom: 16px;
+}
+
+.skill-tag {
+  display: inline-block;
+  background: rgba(226, 183, 20, 0.08);
+  border: 1px solid rgba(226, 183, 20, 0.25);
+  color: #b8930e;
+  font-size: 13px;
+  padding: 6px 16px;
+  border-radius: 20px;
+  margin: 0 6px 10px 0;
+}
+
+.lang-item {
+  display: grid;
+  grid-template-columns: 80px 1fr 40px;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.lang-item span {
+  font-size: 14px;
+  color: #374151;
+}
+
+.lang-bar {
+  height: 6px;
+  background: #e5e7eb;
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.lang-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #0d7377, #14919b);
+  border-radius: 3px;
+}
+
+.lang-level {
+  font-size: 12px;
+  color: #9ca3af;
+  text-align: right;
+}
+
+/* === FOOTER === */
+.card-footer {
+  text-align: center;
+  padding-bottom: 35px;
+}
+
+.card-footer h2 {
+  margin-bottom: 8px;
+}
+
+.card-footer > p {
+  font-size: 14px;
+  color: #9ca3af;
+  margin-bottom: 22px;
+}
+
+.list-inline {
+  list-style: none;
+  padding-left: 0;
+  margin-bottom: 28px;
+}
+
+.list-inline > li {
+  display: inline;
+  padding: 0 14px;
+}
+
+.list-inline a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background: rgba(13, 115, 119, 0.06);
+  border: 1px solid rgba(13, 115, 119, 0.15);
+  color: #14919b;
+  font-size: 18px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.list-inline a:hover {
+  background: #14919b;
+  color: white;
+  border-color: #14919b;
+  box-shadow: 0 4px 16px rgba(20, 145, 155, 0.3);
+  transform: translateY(-3px);
+}
+
+.footer-small {
+  font-size: 12px;
+  color: #9ca3af;
+}
+
+.footer-small i {
+  color: #e2b714;
+}
+
+/* === RESPONSIVE === */
+@media (max-width: 960px) {
+  .container {
+    width: 700px;
+  }
+}
+
+@media (max-width: 720px) {
+  .container {
+    width: 92%;
+    margin: 30px auto;
+  }
+  .card-white {
+    padding: 30px 28px;
+  }
+  h1 {
+    font-size: 30px;
+  }
+  .passions-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .skills-section {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+}
+
+@media (max-width: 540px) {
+  .container {
+    width: 95%;
+    margin: 20px auto;
+  }
+  .card-white {
+    padding: 24px 20px;
+  }
+  h1 {
+    font-size: 26px;
+  }
+  .img-circle {
+    width: 120px;
+    height: 120px;
+  }
+  .passions-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+}
